@@ -3,7 +3,7 @@
 
 package:
   name: r-sjlabelled
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 731c7e907361971dbc890ad80bc95a38ecc38455a0217fdbc3dbb7c60b3648ed
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
